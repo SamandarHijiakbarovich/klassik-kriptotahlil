@@ -1,0 +1,15 @@
+Cryptography has a long history that began with simple substitution of letters. In the time of Julius Caesar
+military messages were protected by shifting every letter of the alphabet by three positions. Such a cipher
+looks strong to an untrained reader, but its weakness becomes clear as soon as we count how often each letter
+appears in the text. In ordinary English the letter E is the most frequent one, followed by T, A and O, and
+this statistical fingerprint survives any monoalphabetic substitution. The Arab scholar Al-Kindi described
+frequency analysis more than a thousand years ago, and since then every cipher that keeps the frequencies of
+the plaintext has been considered insecure. The polyalphabetic cipher of Blaise de Vigenere tried to hide these
+frequencies by using several alphabets selected by a secret keyword. For almost three centuries it was called
+the indecipherable cipher, until Friedrich Kasiski noticed that repeated fragments of the plaintext encrypted
+with the same part of the key produce repeated fragments of the ciphertext. The distance between such repetitions
+is a multiple of the key length. Later William Friedman introduced the index of coincidence, which measures the
+probability that two randomly chosen letters of a text are equal and allows the key length to be estimated
+without searching for repetitions. Once the length is known, the ciphertext splits into several columns, each
+of which is a simple Caesar cipher that can be broken by frequency analysis. Studying these classical attacks
+helps a modern security specialist understand why ciphers must hide all statistical properties of the message.
